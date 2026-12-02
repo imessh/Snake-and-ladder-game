@@ -9,3 +9,7 @@ h1{font-size:clamp(24px,5vw,34px);line-height:1.2;margin:.4em 0}h2{font-size:22p
 .rel{background:#fff;border-radius:14px;padding:12px 16px;margin-top:26px}.rel a{color:#c93461}
 table{border-collapse:collapse;width:100%;background:#fff;border-radius:10px;overflow:hidden;font-size:15px}td,th{border:1px solid #f0d0da;padding:8px;text-align:left}th{background:#ffe0ea}
 footer{text-align:center;font-size:13px;color:#8a6a76;padding:18px}footer a{color:#8a6a76;margin:0 6px}
+.fab{position:fixed;right:14px;bottom:14px;z-index:50;background:#ff4f81;color:#fff;font-weight:800;padding:14px 20px;border-radius:30px;text-decoration:none;box-shadow:0 5px 0 #c93461,0 8px 20px #0004;animation:fabp 1.6s infinite}
+@keyframes fabp{50%{transform:scale(1.08)}}
+figure{margin:16px 0}figure img{width:100%;height:auto;border-radius:14px;box-shadow:0 4px 16px #0003}figcaption{font-size:13px;color:#8a6a76;text-align:center;margin-top:6px}
+main{padding-bottom:80px}

@@ -1,73 +1,18 @@
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://loveladder-game.web.app/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-
-  <url>
-    <loc>https://loveladder-game.web.app/how-to-play-snake-and-ladder</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://loveladder-game.web.app/snake-and-ladder-vs-computer</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://loveladder-game.web.app/long-distance-couple-games</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://loveladder-game.web.app/couples-game-night-ideas</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://loveladder-game.web.app/faq</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://loveladder-game.web.app/about</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <url>
-    <loc>https://loveladder-game.web.app/privacy</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <url>
-    <loc>https://loveladder-game.web.app/terms</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <url>
-    <loc>https://loveladder-game.web.app/contact</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url><loc>https://loveladder-game.web.app/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>1.0</priority><image:image><image:loc>https://loveladder-game.web.app/snake-and-ladder-game-board.jpg</image:loc></image:image></url>
+<url><loc>https://loveladder-game.web.app/how-to-play-snake-and-ladder</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://loveladder-game.web.app/snake-and-ladder-game-board.jpg</image:loc></image:image></url>
+<url><loc>https://loveladder-game.web.app/snake-and-ladder-vs-computer</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://loveladder-game.web.app/snake-and-ladder-game-board.jpg</image:loc></image:image></url>
+<url><loc>https://loveladder-game.web.app/play-snake-and-ladder-online-with-friends</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://loveladder-game.web.app/snake-and-ladder-game-board.jpg</image:loc></image:image></url>
+<url><loc>https://loveladder-game.web.app/online-games-for-couples</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://loveladder-game.web.app/snake-and-ladder-game-board.jpg</image:loc></image:image></url>
+<url><loc>https://loveladder-game.web.app/snake-and-ladder-with-power-ups</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://loveladder-game.web.app/snake-and-ladder-game-board.jpg</image:loc></image:image></url>
+<url><loc>https://loveladder-game.web.app/virtual-date-night-games</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://loveladder-game.web.app/snake-and-ladder-game-board.jpg</image:loc></image:image></url>
+<url><loc>https://loveladder-game.web.app/free-online-board-games-for-two-players</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://loveladder-game.web.app/snake-and-ladder-game-board.jpg</image:loc></image:image></url>
+<url><loc>https://loveladder-game.web.app/long-distance-couple-games</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://loveladder-game.web.app/snake-and-ladder-game-board.jpg</image:loc></image:image></url>
+<url><loc>https://loveladder-game.web.app/couples-game-night-ideas</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://loveladder-game.web.app/snake-and-ladder-game-board.jpg</image:loc></image:image></url>
+<url><loc>https://loveladder-game.web.app/faq</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://loveladder-game.web.app/snake-and-ladder-game-board.jpg</image:loc></image:image></url>
+<url><loc>https://loveladder-game.web.app/about</loc><lastmod>2026-12-02</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+<url><loc>https://loveladder-game.web.app/privacy</loc><lastmod>2026-12-02</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+<url><loc>https://loveladder-game.web.app/terms</loc><lastmod>2026-12-02</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+<url><loc>https://loveladder-game.web.app/contact</loc><lastmod>2026-12-02</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>

@@ -4,6 +4,7 @@
     ".write": false,
     "rooms": {
       "$code": {
+        "fl": {"$id": {".validate": "newData.child('m').isString() && newData.child('m').val().length <= 60"}},
         ".read": "$code.length === 5",
         ".write": "$code.length === 5 && (!data.exists() || data.child('t').val() > now - 604800000)",
         ".validate": "newData.hasChildren(['state','rev','devs','joined'])"

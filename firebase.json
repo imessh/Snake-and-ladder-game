@@ -10,7 +10,7 @@
         {"key": "X-Frame-Options", "value": "SAMEORIGIN"},
         {"key": "Referrer-Policy", "value": "strict-origin-when-cross-origin"},
         {"key": "Strict-Transport-Security", "value": "max-age=31536000; includeSubDomains"}]},
-      {"source": "**/*.@(png|svg|css)", "headers": [{"key": "Cache-Control", "value": "public, max-age=86400"}]},
+      {"source": "**/*.@(png|jpg|svg|css|ico)", "headers": [{"key": "Cache-Control", "value": "public, max-age=86400"}]},
       {"source": "**/*.html", "headers": [{"key": "Cache-Control", "value": "public, max-age=300"}]},
       {"source": "/sw.js", "headers": [{"key": "Cache-Control", "value": "no-cache"}]}
     ]
