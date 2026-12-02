@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- LoveLadder Snake Logo - Google Favicon -->
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<meta charset="utf-8">
+<title>Snake and Ladder for Couples – Play Online Free with Your Partner | LoveLadder</title>
+<meta name="description" content="Play Snake and Ladder online with your partner for free. No login, no download. Send one link to play together long distance, or play against a bot. Fun couples game with power-ups.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ff4f81">
+<link rel="canonical" href="https://loveladder-game.web.app/">
+<link rel="manifest" href="manifest.json"><link rel="alternate" hreflang="x-default" href="https://loveladder-game.web.app/"><link rel="alternate" hreflang="en" href="https://loveladder-game.web.app/"><link rel="apple-touch-icon" href="icon-192.png"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="application-name" content="LoveLadder"><meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="keywords" content="snake and ladder online, couples game, long distance couple games, play snakes and ladders with partner, online board game for couples, free two player game">
+<meta property="og:site_name" content="LoveLadder"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:type" content="website"><meta property="og:title" content="Snake and Ladder for Couples – Play Online Free">
+<meta property="og:description" content="Send a link, play together instantly. No login. Or play vs bot.">
+<meta property="og:url" content="https://loveladder-game.web.app/"><meta property="og:image" content="https://loveladder-game.web.app/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"LoveLadder – Snake and Ladder for Couples","url":"https://loveladder-game.web.app/","applicationCategory":"GameApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free online Snake and Ladder game for couples. No login. Play with a partner via link or vs bot."},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How do I play Snake and Ladder online with my partner?","acceptedAnswer":{"@type":"Answer","text":"Tap Play with Partner, then share the link by WhatsApp or any app. Your partner opens it and the game starts instantly. No login needed."}},
+{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Yes, completely free with no signup."}},
+{"@type":"Question","name":"Can I play without a partner?","acceptedAnswer":{"@type":"Answer","text":"Yes. Choose Play vs Bot to play instantly alone."}},
+{"@type":"Question","name":"What if my internet disconnects?","acceptedAnswer":{"@type":"Answer","text":"Your game is saved. Reopen the same link and continue where you stopped."}}]}]}
+</script>
+<style>
+:root{--pink:#ff4f81;--blue:#3d8bff;--ink:#2a1a22}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:linear-gradient(135deg,#fff0f5,#ffe3ec 50%,#e8f0ff);background-attachment:fixed;color:var(--ink);min-height:100vh;overflow-x:hidden}
+#bgfx{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+#bgfx span{position:absolute;bottom:-60px;opacity:.35;animation:drift linear infinite}
+@keyframes drift{to{transform:translateY(-115vh) rotate(40deg)}}
+nav,header,main,footer{position:relative;z-index:1}
+nav{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;padding:10px;background:#ffffffcc;font-size:14px}
+nav a,article a,footer a{color:#c93461;text-decoration:none;font-weight:600}
+header{text-align:center;padding:10px 12px 0}
+h1{font-size:clamp(22px,5vw,34px);margin:0;animation:wob 3s ease-in-out infinite}@keyframes wob{50%{transform:rotate(-1.5deg) scale(1.03)}}
+.sub{margin:4px 0 0;color:#7a5a66;font-size:14px}
+main{max-width:1180px;margin:0 auto;padding:8px 12px 24px}
+#home{max-width:560px;margin:0 auto}
+.btn{display:block;width:100%;border:0;border-radius:16px;padding:16px;font-size:18px;font-weight:800;color:#fff;background:var(--pink);margin:10px 0;cursor:pointer;box-shadow:0 4px 0 #c93461;transition:transform .1s}
+.btn:hover{transform:scale(1.02)}.btn.b{background:var(--blue);box-shadow:0 4px 0 #2a63b8}.btn.g{background:#fff;color:var(--ink);box-shadow:0 4px 0 #ddc}
+.btn:active{transform:translateY(3px);box-shadow:none}
+input{width:100%;padding:14px;border-radius:14px;border:2px solid #f0b6c6;font-size:17px;margin:6px 0}
+.card{background:#fff;border-radius:18px;padding:14px;box-shadow:0 2px 10px #0001;margin:10px 0}
+.hide{display:none!important}
+#turn{text-align:center;font-weight:900;font-size:clamp(18px,4.5vw,26px);padding:12px;border-radius:16px;margin:8px 0;color:#fff;background:#6b5a63}
+#turn.m0{background:linear-gradient(90deg,#ff4f81,#ff9f43);animation:pulse .9s infinite}
+#turn.m1{background:linear-gradient(90deg,#3d8bff,#22d3ee);animation:pulse .9s infinite}
+@keyframes pulse{50%{transform:scale(1.05);box-shadow:0 0 26px #ffb300}}
+#bar{display:flex;gap:8px;margin:6px 0}
+.pl{flex:1;border-radius:14px;padding:8px 10px;background:#fff;border:3px solid transparent;font-weight:700;font-size:14px;transition:.3s}
+.pl.on{border-color:currentColor;box-shadow:0 0 14px currentColor;animation:bounce 1s infinite}
+.pl small{display:block;font-weight:500;color:#777}
+@keyframes bounce{50%{transform:translateY(-4px)}}
+#board{position:relative;width:100%;aspect-ratio:1;border-radius:14px;overflow:hidden;box-shadow:0 4px 16px #0003;background:#fff;transition:box-shadow .3s}
+#board.my0{box-shadow:0 0 0 6px #ff4f81,0 0 34px #ff4f81}#board.my1{box-shadow:0 0 0 6px #3d8bff,0 0 34px #3d8bff}
+#board.shake{animation:shake .5s}@keyframes shake{20%{transform:translate(-8px,3px) rotate(-1deg)}40%{transform:translate(8px,-3px) rotate(1deg)}60%{transform:translate(-6px,2px)}80%{transform:translate(5px)}}
+.t{position:absolute;width:10%;height:10%;padding:2px;font-size:clamp(7px,1.8vw,12px);font-weight:700;color:#0007}
+.t i{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:clamp(14px,3.6vw,30px);animation:wig 2s infinite}
+@keyframes wig{50%{transform:scale(1.2) rotate(8deg)}}
+svg.ov{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.tok{position:absolute;width:7%;height:7%;border-radius:50%;border:3px solid #fff;box-shadow:0 3px 6px #0007;transition:left .22s,top .22s;transform:translate(-50%,-50%);z-index:3;background:#fff}
+.tok span{display:flex;width:100%;height:100%;align-items:center;justify-content:center;font-size:clamp(12px,3.4vw,26px)}
+.tok.hop span{animation:hop .22s}@keyframes hop{50%{transform:translateY(-70%) scale(1.3)}}
+.tok.me{animation:glow 1s infinite}@keyframes glow{50%{box-shadow:0 0 0 6px #ffe066,0 3px 6px #0007}}
+.bst{position:absolute;font-size:clamp(14px,3.5vw,28px);z-index:6;pointer-events:none;animation:bst 1s forwards}
+@keyframes bst{to{transform:translate(var(--dx),var(--dy)) scale(1.6) rotate(200deg);opacity:0}}
+#legend{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12px;justify-content:center;margin:8px 0;color:#6a4a56;font-weight:600}
+#ctrl{display:flex;align-items:center;gap:14px;margin:12px 0}
+#dice{position:relative;width:84px;height:84px;border-radius:20px;background:#fff;box-shadow:0 5px 0 #ccc;font-size:54px;display:flex;align-items:center;justify-content:center;border:0;cursor:pointer;flex:none}
+#dice.ready{animation:dbounce .7s infinite;box-shadow:0 0 0 4px #ffe066,0 0 26px #ffb300,0 5px 0 #e0a800}
+#dice.ready::after{content:"TAP!";position:absolute;bottom:-18px;font-size:12px;font-weight:900;color:#c93461}
+@keyframes dbounce{50%{transform:translateY(-8px) rotate(6deg)}}
+#dice.tumble{animation:tum .35s infinite linear}@keyframes tum{to{transform:rotate(360deg) scale(1.1)}}
+#msg{flex:1;font-weight:700;min-height:44px}
+#toast{position:fixed;left:50%;top:12%;transform:translateX(-50%);background:#2a1a22ee;color:#fff;padding:12px 18px;border-radius:16px;font-weight:800;z-index:40;max-width:90vw;text-align:center;font-size:18px;animation:pop .35s}
+@keyframes pop{from{transform:translateX(-50%) scale(.5);opacity:0}}
+#ask,#win{position:fixed;inset:0;background:#000a;display:flex;align-items:center;justify-content:center;z-index:30;padding:14px}
+.box{background:#2a222e;color:#fff;border-radius:22px;padding:16px;max-width:440px;width:100%;text-align:center;animation:pop2 .3s}@keyframes pop2{from{transform:scale(.6);opacity:0}}
+.opts{display:flex;gap:8px;margin:12px 0}
+.op{flex:1;background:#ffffff18;border:2px solid #fff3;color:#fff;border-radius:14px;padding:10px 4px;font-size:12px;cursor:pointer}
+.op.s{border-color:#ffe066;background:#ffe06633;transform:scale(1.07)}.op b{display:block;font-size:30px}
+#conn{background:#ffb020;color:#000;text-align:center;font-weight:700;padding:6px;border-radius:10px;margin:6px 0}
+#react{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin:6px 0}#react button{font-size:26px;background:#fff;border:0;border-radius:14px;padding:4px 9px;cursor:pointer;transition:transform .1s}#react button:active{transform:scale(1.4)}
+.float{position:fixed;bottom:-70px;font-size:48px;z-index:45;pointer-events:none;animation:fly 3.2s ease-in forwards}
+@keyframes fly{0%{transform:translate(0,0) scale(.6)}25%{transform:translate(30px,-28vh) scale(1.2)}50%{transform:translate(-30px,-58vh) scale(1)}75%{transform:translate(25px,-86vh) scale(1.2)}100%{transform:translate(0,-118vh) scale(.9);opacity:.8}}
+.conf{position:fixed;top:-20px;width:10px;height:14px;z-index:60;animation:fall linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+.acts{display:flex;gap:8px}.acts .btn{padding:10px;font-size:14px;margin:6px 0}
+.ad{min-height:100px;margin:14px 0;text-align:center;background:#0000000a;border-radius:10px;font-size:11px;color:#999}
+article{max-width:760px;margin:20px auto 0;font-size:15px;line-height:1.55;color:#4a3640}article h2{font-size:19px;margin:18px 0 6px;color:var(--ink)}
+footer{text-align:center;font-size:12px;color:#998;padding:14px}
+@media(min-width:900px){
+#game:not(.hide){display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:6px 22px;align-items:start;justify-content:center}
+#board{grid-column:1;grid-row:1/12;width:min(100%,calc(100vh - 130px));justify-self:center}
+#game>*:not(#board){grid-column:2}}
+</style>
+</head>
+<body>
+<div id="bgfx"></div>
+<nav><a href="/how-to-play-snake-and-ladder">How to Play</a><a href="/snake-and-ladder-vs-computer">Play vs Bot</a><a href="/long-distance-couple-games">Long Distance Games</a><a href="/couples-game-night-ideas">Game Night Ideas</a><a href="/faq">FAQ</a></nav>
+<header><h1>🐍 LoveLadder 🪜</h1><p class="sub">Snake &amp; Ladder for couples – free, no login, just play</p></header>
+<main>
+<section id="home">
+  <input id="name" maxlength="14" placeholder="Your name (optional)" autocomplete="off">
+  <button class="btn" id="bPartner">💕 Play with Partner</button>
+  <button class="btn b" id="bBot">🤖 Play vs Bot</button>
+  <div class="card"><b>Have a code?</b><input id="code" maxlength="5" placeholder="Enter 5-letter code" style="text-transform:uppercase"><button class="btn g" id="bJoin">Join game</button></div>
+  <div class="ad" id="adTop"><!-- AdSense slot --></div>
+</section>
+<section id="game" class="hide">
+  <div id="conn" class="hide">Reconnecting… your game is saved</div>
+  <div id="invite" class="card hide"><b>Invite your partner</b>
+    <button class="btn" id="bShare" style="padding:12px;font-size:16px">📤 Send invite link</button>
+    <div style="display:flex;gap:8px"><button class="btn g" id="bCopy" style="padding:10px;font-size:14px;margin:0">Copy link</button><button class="btn g" id="bWa" style="padding:10px;font-size:14px;margin:0">WhatsApp</button></div>
+    <div style="text-align:center;margin-top:8px">Code: <b id="codeTxt" style="font-size:22px;letter-spacing:3px"></b></div></div>
+  <div id="turn"></div>
+  <div id="bar"><div class="pl" id="p0" style="color:#ff4f81"></div><div class="pl" id="p1" style="color:#3d8bff"></div></div>
+  <div id="board"></div>
+  <div id="legend"><span>🐍 Snake: slide down</span><span>🪜 Ladder: climb up</span><span>🎁 Chest: fortune</span><span>🌀 Portal: teleport</span><span>🟦 Blue snake: freeze</span><span>🎲 Six: roll again</span></div>
+  <div id="ctrl"><button id="dice">🎲</button><div id="msg"></div></div>
+  <div id="react"></div>
+  <div class="acts"><button class="btn g" id="bRestart">🔄 Restart</button><button class="btn g" id="bMute">🔊 Sound</button><button class="btn g" id="bHome">← Menu</button></div>
+  <div class="ad" id="adBot"><!-- AdSense slot --></div>
+</section>
+<article><h2>Why couples love this game</h2><p>Snake and Ladder is the easiest game to play on a date: no rules to argue about, quick turns, and plenty of laughs. Online, it works for long distance couples, for partners on different shifts, or for a quick break together. Use the power-ups to tease each other, and send emoji reactions during the game.</p>
+<h2>Play Snake and Ladder Online with Your Partner</h2>
+<p>LoveLadder is a free online Snake and Ladder game made for couples. Play together even when you are far apart: tap <b>Play with Partner</b>, send the invite link on WhatsApp, and your partner joins in one tap. No login, no app download, no signup.</p>
+<h2>Fun twists for couples</h2>
+<p>Land on treasure chests to win fortunes: shields against snakes, extra rolls, rockets, swaps and freezes. Land on your partner and send them back three tiles. Roll a six for an extra turn. Send quick emoji reactions while you play.</p>
+<h2>Play without a partner</h2>
+<p>Not sure how it works? Read the <a href="/how-to-play-snake-and-ladder">rules and tips</a>, or see our <a href="/long-distance-couple-games">long distance couple games</a> guide.</p><p>Alone? Choose <b>Play vs Bot</b> and start instantly. Your game is saved automatically, so if your connection drops you can reopen the same link and continue.</p>
+<h2>FAQ</h2>
+<p><b>Is it free?</b> Yes. <b>Do we need accounts?</b> No. <b>Does it work on phones?</b> Yes, on any phone, tablet or computer browser.</p>
+</article>
+</main>
+<footer><a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/contact">Contact</a> · <a href="/faq">FAQ</a><br>© LoveLadder · Free online couples game</footer><noscript><p style="text-align:center">LoveLadder needs JavaScript to run the game. Please enable it.</p></noscript>
+<!-- ADS: after AdSense approval add the script here:
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXX" crossorigin="anonymous"></script> -->
+<script src="firebase-config.js"></script>
+<script>if(/[?&]r=/.test(location.search)){var m=document.createElement("meta");m.name="robots";m.content="noindex";document.head.appendChild(m)}</script>
+<script>
+// ================= ENGINE (ported from the app, deterministic) =================
+const SNAKES=[{from:98,to:40,k:'red'},{from:87,to:57,k:'green'},{from:94,to:75,k:'green'},{from:62,to:18,k:'red'},{from:55,to:34,k:'blue'},{from:48,to:26,k:'green'},{from:36,to:6,k:'blue'},{from:70,to:51,k:'blue'}];
+const LADDERS=[{from:3,to:22,k:'wood'},{from:8,to:30,k:'wood'},{from:20,to:41,k:'wood'},{from:27,to:83,k:'gold'},{from:50,to:67,k:'wood'},{from:72,to:93,k:'wood'},{from:15,to:46,k:'gold'}];
+const CHESTS=[11,25,33,45,59,69,81,90],PORTALS=[{from:31,to:64},{from:85,to:52}],CREDIT_STEP=30,Q_COUNT=4;
+const PERK={shield:['🛡️','Shield','Blocks your next snake'],extra:['🎲','Extra roll','Roll again'],rocket:['🚀','Rocket','Jump 6 tiles'],coins:['💰','Credits','+20 credits'],freeze:['❄️','Freeze rival','They skip a turn'],swap:['🔄','Swap places','Trade tiles']};
+const QF=['What fortune do you need right now?','The treasure spirit asks: what do you wish for?','A golden gift! Which fortune will you take?','Destiny whispers: what do you need most?'];
+const QC=['Credit goal reached! Pick your reward.','You earned it! What do you want to buy?','Big spender! Choose your bonus.','Your credits can buy one thing!'];
+const newGame=seed=>({pos:[0,0],shield:[false,false],frozen:[false,false],coins:[0,0],mile:[0,0],asks:[],extra:false,turn:0,win:-1,n:0,seed});
+const rnd=a=>{let t=(a+=0x6d2b79f5);t=Math.imul(t^(t>>>15),t|1);t^=t+Math.imul(t^(t>>>7),t|61);return((t^(t>>>14))>>>0)/4294967296};
+const clone=s=>JSON.parse(JSON.stringify(s));
+function offer(s,p,kind,salt){const a=kind==='fortune'?['shield','extra','rocket','coins','freeze']:['shield','extra','rocket','freeze','swap'];
+for(let i=a.length-1;i>0;i--){const j=Math.floor(rnd(s.seed+salt*7+i*13+s.n*131)*(i+1));[a[i],a[j]]=[a[j],a[i]]}
+return{p,kind,q:Math.floor(rnd(s.seed+salt+s.n*17)*Q_COUNT),opts:a.slice(0,3)}}
+function checkMile(s,p){while(Math.floor(s.coins[p]/CREDIT_STEP)>s.mile[p]){s.mile[p]++;s.asks.push(offer(s,p,'credit',100+s.mile[p]*3+p))}}
+function endTurn(s,steps){const p=s.turn,o=1-p;let next=s.extra?p:o;s.extra=false;if(s.frozen[next]){s.frozen[next]=false;steps.push({k:'skip',p:next});next=1-next}s.turn=next}
+function applyRoll(s0,roll){const s=clone(s0),p=s.turn,o=1-p,steps=[];s.extra=roll===6;const start=s.pos[p];let to=start+roll;
+if(to>100){steps.push({k:'walk',p,from:start,to:100});to=100-(to-100);steps.push({k:'walk',p,from:100,to})}else steps.push({k:'walk',p,from:start,to});
+s.pos[p]=to;const snake=SNAKES.find(x=>x.from===to),ladder=LADDERS.find(x=>x.from===to),portal=PORTALS.find(x=>x.from===to);
+if(to===100){s.win=p;steps.push({k:'win',p})}
+else if(snake){if(s.shield[p]){s.shield[p]=false;steps.push({k:'block',p})}else{steps.push({k:'slide',p,from:to,to:snake.to,snake:true});s.pos[p]=snake.to;if(snake.k==='blue'){s.frozen[p]=true;steps.push({k:'freeze',p})}}}
+else if(ladder){steps.push({k:'slide',p,from:to,to:ladder.to,snake:false});s.pos[p]=ladder.to}
+else if(portal){steps.push({k:'warp',p,from:to,to:portal.to});s.pos[p]=portal.to}
+else if(CHESTS.includes(to)){s.coins[p]+=10;steps.push({k:'chest',p});s.asks.push(offer(s,p,'fortune',to));checkMile(s,p)}
+if(s.win<0&&s.pos[o]>0&&s.pos[o]===s.pos[p]){const b=Math.max(1,s.pos[o]-3);steps.push({k:'bump',p:o,from:s.pos[o],to:b});s.pos[o]=b}
+s.n++;if(s.win<0&&s.asks.length===0)endTurn(s,steps);return{s,steps}}
+function resolveAsk(s0,idx){const s=clone(s0),steps=[],ask=s.asks.shift();if(!ask)return{s,steps};
+const perk=ask.opts[Math.min(Math.max(idx,0),ask.opts.length-1)],p=ask.p,o=1-p;steps.push({k:'perk',p,perk});
+if(perk==='shield')s.shield[p]=true;else if(perk==='extra')s.extra=true;
+else if(perk==='rocket'){const f=s.pos[p],t=Math.min(99,f+6);steps.push({k:'rocket',p,from:f,to:t});s.pos[p]=t}
+else if(perk==='coins'){s.coins[p]+=20;checkMile(s,p)}else if(perk==='freeze')s.frozen[o]=true;
+else if(perk==='swap'){const a=s.pos[p];s.pos[p]=s.pos[o];s.pos[o]=a;steps.push({k:'swap'})}
+if(s.asks.length===0)endTurn(s,steps);return{s,steps}}
+function botPick(s,ask){const sc=k=>({rocket:4,freeze:3,extra:3,shield:2,coins:1,swap:s.pos[ask.p]<s.pos[1-ask.p]?5:0}[k]+Math.random());let b=0;ask.opts.forEach((k,i)=>{if(sc(k)>sc(ask.opts[b]))b=i});return b}
+const tileXY=t=>{const i=Math.max(1,t)-1,row=Math.floor(i/10);let col=i%10;if(row%2)col=9-col;return{x:col*10+5,y:(9-row)*10+5}};
+
+// ================= UI =================
+const $=id=>document.getElementById(id),sleep=ms=>new Promise(r=>setTimeout(r,ms)),pick=a=>a[Math.floor(Math.random()*a.length)];
+const LS={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}},del:k=>{try{localStorage.removeItem(k)}catch(e){}}};
+const dev=LS.get('dev')||(()=>{const d=Math.random().toString(36).slice(2,10);LS.set('dev',d);return d})();
+let mode=null,me=0,S=null,rev=0,code=null,names=['Player 1','Player 2'],busy=false,queue=[],disp=[0,0],sel=-1,room=null,lastReact=0,lastCan=false,tumbling=null,muted=LS.get('mute')==='1';
+// ---- sounds (synthesized, no files) ----
+let AC;function ac(){if(!AC){try{AC=new(window.AudioContext||window.webkitAudioContext)()}catch(e){}}if(AC&&AC.state==='suspended')AC.resume();return AC}
+function tone(f,d=.1,type='sine',v=.15,t0=0,f2){const a=ac();if(!a||muted)return;const o=a.createOscillator(),g=a.createGain(),t=a.currentTime+t0;o.type=type;o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+d);g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g);g.connect(a.destination);o.start(t);o.stop(t+d+.02)}
+const arp=(fs,d,type,v,gap)=>fs.forEach((f,i)=>tone(f,d,type,v,i*gap));
+const SFX={tick:()=>tone(500+Math.random()*120,.05,'square',.05),roll:()=>{for(let i=0;i<7;i++)tone(180+Math.random()*320,.05,'square',.06,i*.06)},
+up:()=>arp([392,494,587,784,988],.15,'triangle',.15,.08),snake:()=>{tone(700,.8,'sawtooth',.13,0,60);tone(350,.7,'square',.05,.1,40)},
+chest:()=>arp([659,784,988,1319],.18,'triangle',.15,.07),boing:()=>{tone(150,.35,'sine',.3,0,600);tone(600,.3,'sine',.2,.3,120)},
+freeze:()=>arp([1400,1100,800,500],.12,'sine',.12,.07),shield:()=>{tone(300,.3,'square',.1,0,900)},warp:()=>tone(200,.5,'sine',.2,0,1600),
+turn:()=>arp([660,880],.12,'triangle',.14,.1),pop:()=>tone(900,.12,'sine',.18,0,300),
+win:()=>arp([523,659,784,1047,784,1047,1319],.2,'triangle',.18,.12),lose:()=>arp([400,350,300,220],.3,'sawtooth',.1,.18)};
+// ---- fun fx ----
+const FUN={snake:['🐍 SSSLIPPERY! {n} slides down!','😱 {n} got bitten! Ouch!','🐍 Snake says: nom nom nom','🤣 {n} fell for it again!'],ladder:['🪜 Wheeee! {n} climbs!','🚀 Shortcut! {n} is cheating (legally)','😎 Smooth moves, {n}!'],bump:['💥 BOOM! Back you go, {n}!','😂 {n} got bullied 3 tiles back'],chest:['🎁 Treasure! Cha-ching! 💰','🤑 Free stuff!'],warp:['🌀 Whoooosh! Teleport!','🌀 Wait… where am I?!']};
+const fun=(k,p)=>pick(FUN[k]).replace('{n}',who(p));
+function burst(tile,em){const b=$('board'),{x,y}=tileXY(tile);for(let i=0;i<7;i++){const s=document.createElement('span');s.className='bst';s.textContent=pick(em);s.style.left=x+'%';s.style.top=y+'%';const a=Math.random()*6.28,r=40+Math.random()*60;s.style.setProperty('--dx',Math.cos(a)*r+'px');s.style.setProperty('--dy',Math.sin(a)*r+'px');b.appendChild(s);setTimeout(()=>s.remove(),1000)}}
+function shake(){const b=$('board');b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');navigator.vibrate&&navigator.vibrate(150)}
+function face(p,e,ms){const el=$('k'+p).firstChild,d=p?'😎':'😍';el.textContent=e;setTimeout(()=>{el.textContent=d},ms||1500)}
+function confetti(){const c=['#ff4f81','#3d8bff','#ffe066','#2fb344','#a855f7'];for(let i=0;i<90;i++){const d=document.createElement('div');d.className='conf';d.style.left=Math.random()*100+'vw';d.style.background=pick(c);d.style.animationDuration=2+Math.random()*2.5+'s';d.style.animationDelay=Math.random()*.8+'s';document.body.appendChild(d);setTimeout(()=>d.remove(),5500)}}
+function floatEmoji(e,n=5){SFX.pop();for(let i=0;i<n;i++)setTimeout(()=>{const d=document.createElement('div');d.className='float';d.textContent=e;d.style.left=(5+Math.random()*85)+'%';document.body.appendChild(d);setTimeout(()=>d.remove(),3300)},i*180)}
+(function(){const bg=$('bgfx'),e=['💗','🎲','🐍','🪜','💙','✨','🎁'];for(let i=0;i<14;i++){const s=document.createElement('span');s.textContent=e[i%e.length];s.style.left=Math.random()*100+'%';s.style.fontSize=18+Math.random()*26+'px';s.style.animationDuration=14+Math.random()*16+'s';s.style.animationDelay=-Math.random()*20+'s';bg.appendChild(s)}})();
+
+// ---- board ----
+function buildBoard(){const b=$('board');let h='';
+const base={},snakeHeads=SNAKES.map(s=>s.from),ladBase=LADDERS.map(l=>l.from);
+for(let t=1;t<=100;t++){const{x,y}=tileXY(t);let c=((Math.floor((t-1)/10)+(t-1)%10)%2)?'#ffeaf1':'#fff8dc',ic='';
+if(CHESTS.includes(t)){c='#ffe27a';ic='🎁'}else if(PORTALS.some(p=>p.from===t||p.to===t)){c='#dcc2ff';ic='🌀'}
+else if(snakeHeads.includes(t))c=SNAKES.find(s=>s.from===t).k==='blue'?'#bcd8ff':'#ffc4c4';else if(ladBase.includes(t))c='#c9f2c4';
+if(t===100){c='#ffd54a';ic='🏆'}if(t===1)ic='🏁';
+h+=`<div class="t" style="left:${x-5}%;top:${y-5}%;background:${c}">${t}${ic?`<i>${ic}</i>`:''}</div>`}
+const col={green:['#2fb344','#176b27'],red:['#e5383b','#7d1214'],blue:['#2f7bff','#123c99']};
+let sv='<svg class="ov" viewBox="0 0 100 100">';
+LADDERS.forEach(l=>{const a=tileXY(l.from),c=tileXY(l.to),dx=c.x-a.x,dy=c.y-a.y,len=Math.hypot(dx,dy),nx=-dy/len*1.7,ny=dx/len*1.7,cl=l.k==='gold'?'#f5b800':'#b8682e',dk=l.k==='gold'?'#8a6500':'#5e3414';
+for(const [w,cc] of [[1.9,dk],[1.1,cl]]){sv+=`<g stroke="${cc}" stroke-linecap="round"><line x1="${a.x+nx}" y1="${a.y+ny}" x2="${c.x+nx}" y2="${c.y+ny}" stroke-width="${w}"/><line x1="${a.x-nx}" y1="${a.y-ny}" x2="${c.x-nx}" y2="${c.y-ny}" stroke-width="${w}"/>`;
+for(let i=1;i<len/3.2;i++){const f=i*3.2/len;sv+=`<line x1="${a.x+dx*f+nx}" y1="${a.y+dy*f+ny}" x2="${a.x+dx*f-nx}" y2="${a.y+dy*f-ny}" stroke-width="${w*.8}"/>`}sv+='</g>'}});
+SNAKES.forEach(s=>{const a=tileXY(s.from),c=tileXY(s.to),dx=c.x-a.x,dy=c.y-a.y,len=Math.hypot(dx,dy),px=-dy/len,py=dx/len,N=30;let d='';
+for(let i=0;i<=N;i++){const t=i/N,o=Math.sin(t*Math.PI*4)*Math.sin(t*Math.PI)*3.2;d+=(i?'L':'M')+(a.x+dx*t+px*o).toFixed(1)+' '+(a.y+dy*t+py*o).toFixed(1)}
+const[m,dk]=col[s.k];
+sv+=`<path d="${d}" fill="none" stroke="${dk}" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="${m}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="#ffffffaa" stroke-width="1.2" stroke-dasharray="1.2 2.6"/>
+<circle cx="${c.x}" cy="${c.y}" r="1.1" fill="${dk}"/><ellipse cx="${a.x}" cy="${a.y}" rx="3.6" ry="3.1" fill="${m}" stroke="${dk}" stroke-width=".7"/><circle cx="${a.x-1.3}" cy="${a.y-1}" r="1" fill="#fff"/><circle cx="${a.x+1.3}" cy="${a.y-1}" r="1" fill="#fff"/><circle cx="${a.x-1.3}" cy="${a.y-.9}" r=".45" fill="#000"/><circle cx="${a.x+1.3}" cy="${a.y-.9}" r=".45" fill="#000"/><path d="M${a.x} ${a.y+2} l0 1.8 m0 0 l-.8 .9 m.8 -.9 l.8 .9" stroke="#e11" stroke-width=".4" fill="none"/>`});
+b.innerHTML=h+sv+'</svg><div class="tok" id="k0"><span>😍</span></div><div class="tok" id="k1"><span>😎</span></div>'}
+function place(){[0,1].forEach(p=>{const el=$('k'+p);if(disp[p]<=0){el.style.left=(p?96:90)+'%';el.style.top='96.5%';return}
+const{x,y}=tileXY(disp[p]),same=disp[0]===disp[1];el.style.left=(x+(same?(p?1.8:-1.8):0))+'%';el.style.top=y+'%'})}
+function who(p){return mode==='bot'?(p===0?'You':'Bot 🤖'):(p===me?'You':names[p]||'Partner')}
+const FACES=['⚀','⚁','⚂','⚃','⚄','⚅'];
+function tumble(on){const d=$('dice');clearInterval(tumbling);tumbling=null;d.classList.toggle('tumble',on);if(on){tumbling=setInterval(()=>{d.textContent=FACES[Math.floor(Math.random()*6)]},70);setTimeout(()=>{if(tumbling){tumble(false);render()}},3000)}}
+function render(){if(!S)return;
+[0,1].forEach(p=>{const e=$('p'+p);e.className='pl'+(S.turn===p&&S.win<0?' on':'');
+e.innerHTML=`${p?'😎':'😍'} ${who(p)}${mode==='room'&&p!==me?` <span>${room&&room.on&&room.on[p]?'🟢':'⚪'}</span>`:''}<small>Tile ${S.pos[p]||'start'} · 💰${S.coins[p]}${S.shield[p]?' 🛡️':''}${S.frozen[p]?' ❄️':''}</small>`});
+const my=mode==='bot'?0:me,joined=mode==='bot'||(room&&room.joined&&room.joined[1]),canRoll=!busy&&S.win<0&&S.turn===my&&!S.asks.length&&joined;
+const d=$('dice');d.disabled=!canRoll;d.classList.toggle('ready',canRoll&&!tumbling);if(!canRoll&&!tumbling&&!busy&&d.textContent==='🎲'){}
+const bd=$('board');bd.className=canRoll?'my'+my:'';
+if(canRoll&&!lastCan){SFX.turn();navigator.vibrate&&navigator.vibrate([80,60,80])}lastCan=canRoll;
+const tb=$('turn');let t='',cls='';
+if(S.win>=0){t='🏆 '+who(S.win)+' won!'}else if(!joined){t='💌 Waiting for your partner to join…'}
+else if(S.asks.length){t=S.asks[0].p===my?'🎁 Choose your fortune!':'🎁 '+who(S.asks[0].p)+' is choosing…';if(S.asks[0].p===my)cls='m'+my}
+else if(S.turn===my){t='🎲 YOUR TURN! Tap the dice!';cls='m'+my}else t='⏳ '+who(S.turn)+' is playing…';
+if(!busy){tb.textContent=t;tb.className=cls}
+if(!busy)$('msg').textContent=S.win>=0?'Game over':canRoll?'Roll the dice! 🎲':'';
+const a=S.asks[0],askEl=$('ask');
+if(a&&a.p===my&&!busy){if(!askEl)showAsk(a)}else if(askEl)askEl.remove();
+if(S.win>=0&&!busy&&!$('win'))showWin();else if(S.win<0&&$('win'))$('win').remove()}
+function showAsk(a){sel=-1;const d=document.createElement('div');d.id='ask';
+d.innerHTML=`<div class="box"><div style="font-size:12px;color:#ffe066">${a.kind==='credit'?'💳 '+CREDIT_STEP+' CREDITS UNLOCKED':'🎁 FORTUNE GIFT'}</div><h3>${(a.kind==='credit'?QC:QF)[a.q%4]}</h3><div class="opts">${a.opts.map((k,i)=>`<button class="op" data-i="${i}"><b>${PERK[k][0]}</b>${PERK[k][1]}<br><small>${PERK[k][2]}</small></button>`).join('')}</div><button class="btn" id="okAsk" disabled>Tap one to choose</button></div>`;
+document.body.appendChild(d);
+d.querySelectorAll('.op').forEach(b=>b.onclick=()=>{ac();SFX.pop();sel=+b.dataset.i;d.querySelectorAll('.op').forEach(x=>x.classList.toggle('s',x===b));$('okAsk').disabled=false;$('okAsk').textContent='Confirm '+PERK[a.opts[sel]][1]+' ✓'});
+$('okAsk').onclick=()=>{if(sel<0)return;const i=sel;d.remove();submit('ask',i)}}
+function showWin(){const d=document.createElement('div');d.id='win';const mine=mode==='bot'?S.win===0:S.win===me;
+d.innerHTML=`<div class="box"><div style="font-size:64px">${mine?'🥳':'😭'}</div><h2>${who(S.win)} won!</h2><p>${mine?'Champion! Time to rub it in 😏':'So close! Demand a rematch 😤'}</p><button class="btn" id="again">🔄 Play again</button><button class="btn g" id="share2">Share this game</button></div>`;
+document.body.appendChild(d);$('again').onclick=()=>{ac();submit('reset')};$('share2').onclick=shareSite}
+function toast(t){let e=$('toast');if(e)e.remove();e=document.createElement('div');e.id='toast';e.textContent=t;document.body.appendChild(e);clearTimeout(toast.t);toast.t=setTimeout(()=>e.remove(),1700)}
+async function walk(p,from,to){const dir=to>=from?1:-1,el=$('k'+p);for(let t=from+dir;dir>0?t<=to:t>=to;t+=dir){disp[p]=t;place();el.classList.remove('hop');void el.offsetWidth;el.classList.add('hop');SFX.tick();await sleep(130)}}
+async function slideTo(p,to,ms){const el=$('k'+p);el.style.transition=`left ${ms}ms ease-in-out,top ${ms}ms ease-in-out`;disp[p]=to;place();await sleep(ms);el.style.transition=''}
+async function rollAnim(n){if(!tumbling){tumble(true);SFX.roll();await sleep(650)}else await sleep(250);tumble(false);$('dice').textContent=FACES[n-1];await sleep(250)}
+async function playSteps(steps){for(const st of steps){const tb=$('turn');
+if(st.k==='walk')await walk(st.p,st.from,st.to);
+else if(st.k==='slide'){toast(fun(st.snake?'snake':'ladder',st.p));await sleep(450);
+if(st.snake){face(st.p,'😵',2000);SFX.snake();burst(st.from,['🐍','💀','😱']);shake();await slideTo(st.p,st.to,900)}
+else{face(st.p,'🤩',2000);SFX.up();burst(st.from,['✨','🎉','⭐']);await slideTo(st.p,st.to,900)}await sleep(300)}
+else if(st.k==='warp'){toast(fun('warp',st.p));SFX.warp();burst(st.from,['🌀','✨']);await sleep(400);await slideTo(st.p,st.to,500);burst(st.to,['🌀','✨']);await sleep(300)}
+else if(st.k==='chest'){toast(fun('chest',st.p));SFX.chest();burst(disp[st.p],['🎁','💰','✨','💎']);await sleep(900)}
+else if(st.k==='block'){toast('🛡️ BLOCKED! Snake said "ouch"');SFX.shield();face(st.p,'😏',1800);burst(disp[st.p],['🛡️','✨']);await sleep(1000)}
+else if(st.k==='freeze'){toast('❄️ '+who(st.p)+' is frozen next turn! Brrr');SFX.freeze();face(st.p,'🥶',2000);await sleep(900)}
+else if(st.k==='skip'){toast('❄️ '+who(st.p)+' skips a turn 🥶');SFX.freeze();await sleep(900)}
+else if(st.k==='bump'){toast(fun('bump',st.p));SFX.boing();face(st.p,'😭',1800);burst(st.from,['💥','💫']);shake();await sleep(400);await slideTo(st.p,st.to,500);await sleep(300)}
+else if(st.k==='perk'){toast(PERK[st.perk][0]+' '+who(st.p)+' took '+PERK[st.perk][1]+'!');SFX.chest();await sleep(800)}
+else if(st.k==='rocket'){SFX.warp();burst(st.from,['🚀','🔥']);await slideTo(st.p,st.to,700);await sleep(200)}
+else if(st.k==='swap'){toast('🔄 Plot twist! Places swapped!');SFX.warp();await sleep(900)}
+else if(st.k==='win'){toast('🏆 '+who(st.p)+' reached 100!!');confetti();(mode==='bot'?st.p===0:st.p===me)?SFX.win():SFX.lose();await sleep(900)}}}
+async function apply(u){queue.push(u);if(busy)return;busy=true;
+while(queue.length){const x=queue.shift();
+if(x.rev<=rev&&S&&!x.force)continue;
+if(S&&x.ev&&x.rev===rev+1){if(x.ev.roll){$('turn').textContent='🎲 '+who(x.ev.by)+' rolled a '+x.ev.roll+'!';await rollAnim(x.ev.roll)}await playSteps(x.ev.steps)}
+S=x.state;rev=x.rev;disp=[...S.pos];place();
+if(mode==='bot')LS.set('botgame',JSON.stringify({S,rev}))}
+busy=false;tumble(false);render();botLoop()}
+let botTimer;function botLoop(){clearTimeout(botTimer);if(mode!=='bot'||busy||!S||S.win>=0)return;
+if(S.asks.length&&S.asks[0].p===1)botTimer=setTimeout(()=>submit('ask',botPick(S,S.asks[0]),1),1100);
+else if(!S.asks.length&&S.turn===1)botTimer=setTimeout(()=>submit('roll',0,1),1100+Math.random()*700)}
+function submit(kind,val,asBot){
+if(kind==='reset'&&mode==='bot'){apply({state:newGame(Math.floor(Math.random()*1e9)),rev:rev+1,ev:null,force:1});return}
+if(mode==='bot'){let r;if(kind==='roll'){if(S.turn!==(asBot?1:0)||S.asks.length||S.win>=0)return;const roll=1+Math.floor(Math.random()*6);r=applyRoll(S,roll);apply({state:r.s,rev:rev+1,ev:{roll,steps:r.steps,by:S.turn}})}
+else{if(!S.asks.length||S.asks[0].p!==(asBot?1:0))return;const by=S.asks[0].p;r=resolveAsk(S,val);apply({state:r.s,rev:rev+1,ev:{roll:0,steps:r.steps,by}})}return}
+const my=me;room.ref.transaction(cur=>{if(!cur)return cur;const st=JSON.parse(cur.state);
+if(kind==='reset'){cur.state=JSON.stringify(newGame(Math.floor(Math.random()*1e9)));cur.rev=(cur.rev||0)+1;cur.ev=null;return cur}
+if(st.win>=0)return;
+if(kind==='roll'){if(st.turn!==my||st.asks.length||!(cur.joined&&cur.joined[1]))return;const roll=1+Math.floor(Math.random()*6),r=applyRoll(st,roll);cur.state=JSON.stringify(r.s);cur.rev=cur.rev+1;cur.ev=JSON.stringify({roll,steps:r.steps,by:my,rev:cur.rev});return cur}
+if(!st.asks.length||st.asks[0].p!==my)return;const r=resolveAsk(st,val);cur.state=JSON.stringify(r.s);cur.rev=cur.rev+1;cur.ev=JSON.stringify({roll:0,steps:r.steps,by:my,rev:cur.rev});return cur},()=>{},false)}
+$('dice').onclick=()=>{ac();if($('dice').disabled)return;$('dice').classList.remove('ready');if(mode==='room'){tumble(true);SFX.roll()}submit('roll')};
+
+// ================= ONLINE (Firebase Realtime Database, no login) =================
+let db=null;
+function loadFirebase(){return new Promise((res,rej)=>{if(window.firebase&&firebase.database)return res();const v='10.12.2';let n=0;['app','database'].forEach(m=>{const s=document.createElement('script');s.src=`https://www.gstatic.com/firebasejs/${v}/firebase-${m}-compat.js`;s.onload=()=>{if(++n===2)res()};s.onerror=rej;document.head.appendChild(s)})})}
+async function initDb(){if(db)return;if(!window.FIREBASE_CONFIG||!FIREBASE_CONFIG.apiKey||/PASTE/.test(FIREBASE_CONFIG.apiKey)){alert('Online mode is not configured yet. Add your Firebase config in firebase-config.js');throw 0}
+await loadFirebase();firebase.initializeApp(FIREBASE_CONFIG);db=firebase.database();
+db.ref('.info/connected').on('value',s=>$('conn').classList.toggle('hide',s.val()!==false||mode!=='room'))}
+const mkCode=()=>{const c='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';let s='';for(let i=0;i<5;i++)s+=c[Math.floor(Math.random()*c.length)];return s};
+const myName=()=>($('name').value.trim()||LS.get('name')||'').slice(0,14);
+function link(){return location.origin+location.pathname+'?r='+code}
+async function startRoom(c,create){mode='room';code=c;LS.set('room',c);LS.set('name',myName());
+showGame();$('turn').textContent='⏳ Joining the game…';$('turn').className='';
+try{await initDb()}catch(e){return goHome()}
+const ref=db.ref('rooms/'+c);room={ref};
+try{
+if(create){const seed=Math.floor(Math.random()*1e9);await ref.set({state:JSON.stringify(newGame(seed)),rev:1,ev:null,names:[myName()||'Player 1',''],devs:[dev,''],joined:[true,false],t:Date.now()});me=0}
+else{const snap=await ref.get();if(!snap.exists()){alert('Game not found. Check the link or code.');return goHome()}
+const v=snap.val();if(v.devs[0]===dev)me=0;else if(v.devs[1]===dev)me=1;
+else if(!v.devs[1]){me=1;await ref.update({'devs/1':dev,'joined/1':true,'names/1':myName()||'Player 2'})}
+else{alert('This game already has two players. Start your own!');return goHome()}}
+}catch(e){alert('Could not connect. Check your internet and try again.');return goHome()}
+history.replaceState(null,'','?r='+c);
+$('codeTxt').textContent=c;
+const on=db.ref('rooms/'+c+'/on/'+me);on.set(true);on.onDisconnect().set(false);
+db.ref('.info/connected').on('value',s=>{if(s.val()&&mode==='room')on.set(true)});
+let first=true;
+ref.on('value',s=>{const v=s.val();if(!v)return;room={ref,joined:v.joined,on:v.on||[]};names=v.names;
+$('invite').classList.toggle('hide',me!==0||!!v.joined[1]);
+const st=JSON.parse(v.state);let ev=null;try{ev=v.ev?JSON.parse(v.ev):null}catch(e){}
+apply({state:st,rev:v.rev,ev,force:first||v.rev<rev});first=false;render()});
+db.ref('rooms/'+c+'/re').on('value',s=>{const v=s.val();if(v&&v.t>lastReact&&v.by!==me&&Date.now()-v.t<5000){lastReact=v.t;floatEmoji(v.e)}})}
+['😂','🤣','😍','😈','🙈','😭','🔥','❤️'].forEach(e=>{const b=document.createElement('button');b.textContent=e;b.onclick=()=>{ac();floatEmoji(e);if(mode==='room')db.ref('rooms/'+code+'/re').set({e,by:me,t:Date.now()})};$('react').appendChild(b)});
+
+// ================= navigation =================
+function showGame(){$('home').classList.add('hide');$('game').classList.remove('hide');if(!$('k0'))buildBoard();place()}
+function goHome(){mode=null;S=null;rev=0;queue=[];busy=false;clearTimeout(botTimer);if(room&&room.ref)room.ref.off();room=null;LS.del('room');history.replaceState(null,'',location.pathname);
+$('game').classList.add('hide');$('home').classList.remove('hide');['ask','win'].forEach(i=>{const e=$(i);e&&e.remove()})}
+function startBot(resume){mode='bot';me=0;names=['You','Bot'];LS.set('name',myName());showGame();
+let g=null;if(resume){try{g=JSON.parse(LS.get('botgame'))}catch(e){}}
+$('invite').classList.add('hide');apply(g&&g.S?{state:g.S,rev:g.rev,ev:null,force:1}:{state:newGame(Math.floor(Math.random()*1e9)),rev:1,ev:null,force:1})}
+async function shareSite(){const url=mode==='room'?link():location.origin+location.pathname,t='Play Snake & Ladder with me 💕';
+if(navigator.share){try{await navigator.share({title:'LoveLadder',text:t,url})}catch(e){}}else{navigator.clipboard&&navigator.clipboard.writeText(url);toast('Link copied!')}}
+$('bPartner').onclick=()=>{ac();startRoom(mkCode(),true).then(()=>shareSite()).catch(()=>{})};
+$('bBot').onclick=()=>{ac();LS.del('botgame');startBot(false)};
+$('bJoin').onclick=()=>{ac();const c=$('code').value.trim().toUpperCase();if(c.length===5)startRoom(c,false).catch(()=>{});else toast('Enter the 5-letter code')};
+$('bShare').onclick=shareSite;
+$('bCopy').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(link());toast('Link copied!')};
+$('bWa').onclick=()=>window.open('https://wa.me/?text='+encodeURIComponent('Play Snake & Ladder with me 💕 '+link()));
+$('bHome').onclick=goHome;
+$('bRestart').onclick=()=>{if(confirm(mode==='room'?'Restart the game for both players?':'Restart the game?'))submit('reset')};
+function muteLbl(){$('bMute').textContent=muted?'🔇 Muted':'🔊 Sound'}muteLbl();
+$('bMute').onclick=()=>{muted=!muted;LS.set('mute',muted?'1':'0');muteLbl();ac();SFX.pop()};
+$('name').value=LS.get('name')||'';
+// invite link opens the board directly; otherwise resume last game
+(function(){const r=(new URLSearchParams(location.search).get('r')||'').toUpperCase(),saved=LS.get('room');
+if(r.length===5)startRoom(r,false).catch(()=>{});else if(saved)startRoom(saved,false).catch(()=>{})})();
+if('serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+</script>
+</body>
+</html>

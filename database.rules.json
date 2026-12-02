@@ -1,0 +1,13 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "rooms": {
+      "$code": {
+        ".read": "$code.length === 5",
+        ".write": "$code.length === 5 && (!data.exists() || data.child('t').val() > now - 604800000)",
+        ".validate": "newData.hasChildren(['state','rev','devs','joined'])"
+      }
+    }
+  }
+}
