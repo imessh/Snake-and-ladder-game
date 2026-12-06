@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>LoveLadder</title>
+  <id>https://loveladder-game.web.app/</id>
+  <link href="https://loveladder-game.web.app/"/>
+  <link rel="self" href="https://loveladder-game.web.app/atom.xml"/>
+  <updated>2026-12-03T00:00:00Z</updated>
+  <author><name>LoveLadder</name></author>
+  <entry>
+    <title>LoveLadder Home</title>
+    <link href="https://loveladder-game.web.app/"/>
+    <id>https://loveladder-game.web.app/</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+  </entry>
+  <entry>
+    <title>How to Play Snake and Ladder</title>
+    <link href="https://loveladder-game.web.app/how-to-play-snake-and-ladder"/>
+    <id>https://loveladder-game.web.app/how-to-play-snake-and-ladder</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+  </entry>
+  <entry>
+    <title>Snake and Ladder vs Computer</title>
+    <link href="https://loveladder-game.web.app/snake-and-ladder-vs-computer"/>
+    <id>https://loveladder-game.web.app/snake-and-ladder-vs-computer</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+  </entry>
+  <entry>
+    <title>Play Snake and Ladder Online with Friends</title>
+    <link href="https://loveladder-game.web.app/play-snake-and-ladder-online-with-friends"/>
+    <id>https://loveladder-game.web.app/play-snake-and-ladder-online-with-friends</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+  </entry>
+  <entry>
+    <title>Online Games for Couples</title>
+    <link href="https://loveladder-game.web.app/online-games-for-couples"/>
+    <id>https://loveladder-game.web.app/online-games-for-couples</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+  </entry>
+  <entry>
+    <title>Snake and Ladder with Power-Ups</title>
+    <link href="https://loveladder-game.web.app/snake-and-ladder-with-power-ups"/>
+    <id>https://loveladder-game.web.app/snake-and-ladder-with-power-ups</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+  </entry>
+  <entry>
+    <title>Virtual Date Night Games</title>
+    <link href="https://loveladder-game.web.app/virtual-date-night-games"/>
+    <id>https://loveladder-game.web.app/virtual-date-night-games</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+  </entry>
+  <entry>
+    <title>Free Online Board Games for Two Players</title>
+    <link href="https://loveladder-game.web.app/free-online-board-games-for-two-players"/>
+    <id>https://loveladder-game.web.app/free-online-board-games-for-two-players</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+  </entry>
+  <entry>
+    <title>Long Distance Couple Games</title>
+    <link href="https://loveladder-game.web.app/long-distance-couple-games"/>
+    <id>https://loveladder-game.web.app/long-distance-couple-games</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+  </entry>
+  <entry>
+    <title>Couples Game Night Ideas</title>
+    <link href="https://loveladder-game.web.app/couples-game-night-ideas"/>
+    <id>https://loveladder-game.web.app/couples-game-night-ideas</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+  </entry>
+  <entry>
+    <title>FAQ</title>
+    <link href="https://loveladder-game.web.app/faq"/>
+    <id>https://loveladder-game.web.app/faq</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+  </entry>
+  <entry>
+    <title>About</title>
+    <link href="https://loveladder-game.web.app/about"/>
+    <id>https://loveladder-game.web.app/about</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+  </entry>
+  <entry>
+    <title>Privacy</title>
+    <link href="https://loveladder-game.web.app/privacy"/>
+    <id>https://loveladder-game.web.app/privacy</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+  </entry>
+  <entry>
+    <title>Terms</title>
+    <link href="https://loveladder-game.web.app/terms"/>
+    <id>https://loveladder-game.web.app/terms</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+  </entry>
+  <entry>
+    <title>Contact</title>
+    <link href="https://loveladder-game.web.app/contact"/>
+    <id>https://loveladder-game.web.app/contact</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+  </entry>
+</feed>
