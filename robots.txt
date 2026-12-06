@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://loveladder-game.web.app/sitemap-pages.xml
-Sitemap: https://loveladder-game.web.app/atom.xml
+Sitemap: https://loveladder-game.web.app/sitemap.xml
